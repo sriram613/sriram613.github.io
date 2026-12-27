@@ -91,7 +91,7 @@
     <section class="wrap section" id="projects" aria-labelledby="proj-title">
       <h2 id="proj-title">Projects</h2>
       <p class="section-lede">
-        Small, working AI products I build in the open. Each one has a README, a demo and the code.
+        Small, working AI products I build end to end.
       </p>
       <div class="grid">
         <!--
@@ -107,6 +107,12 @@
           <p>Unit tests for AI agents: plain-English rules, graded by a judge model with evidence, in CI. Exact tool-call checks, multi-turn conversations, regression tracking, and an optional second judge. One Rust binary that runs free on Ollama locally and on any hosted provider in CI.</p>
           <ul class="chips"><li>Rust</li><li>rig</li><li>Ollama</li><li>Bedrock / OpenAI</li><li>LLM evaluation</li><li>Agent tool use</li></ul>
           <p class="project-links"><a href="https://sriram613.github.io/evalforge/">Website</a> · <a href="https://github.com/sriram613/evalforge">GitHub</a> · <a href="https://crates.io/crates/evalforge">crates.io</a></p>
+        </article>
+        <article class="card project">
+          <h3>SciFlyer <span class="tag">Android · private beta</span></h3>
+          <p>A mobile app that explains new research papers in plain English and lets you chat with the papers you pick. A Rust backend on Cloudflare Workers runs all the AI: summaries grounded in the paper, a chat with guardrails that refuses off-topic requests and cites arXiv and Wikipedia, tamper-proof chat history, per-plan quotas and a monthly cost budget. The phone never holds a model key.</p>
+          <ul class="chips"><li>Rust</li><li>rig</li><li>Cloudflare Workers + D1</li><li>Gemini</li><li>Expo / React Native</li><li>RevenueCat</li><li>LLM guardrails</li></ul>
+          <p class="project-links">Closed source · in private testing</p>
         </article>
       </div>
     </section>
